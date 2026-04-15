@@ -17,10 +17,16 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/nav.css">
-  <link rel="stylesheet" href="css/about.css">
   <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/photo.css">
   <link rel="stylesheet" href="css/ticker.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/experience.css">
   <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/demo.css">
+  <link rel="stylesheet" href="css/skills.css">
+  <link rel="stylesheet" href="css/achievements.css">
+  <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
 
@@ -79,8 +85,9 @@
     <div class="hero-meta-right">New Delhi ·&nbsp; 28°N 77°E</div>
   </div>
 
-  <!-- Main content -->
+  <!-- Main content: text left, portrait right -->
   <div class="hero-content">
+    <div class="hero-text-col">
     <div class="hero-kicker">Computer Science Engineer</div>
 
     <h1 class="hero-headline">
@@ -88,6 +95,21 @@
       <span class="line"><span class="line-inner">that <em>hold up</em></span></span>
       <span class="line"><span class="line-inner">under load.</span></span>
     </h1>
+
+    </div><!-- /hero-text-col -->
+
+    <!-- ── Cinematic hero portrait ──
+         Drop your photo at: assets/photo.jpg             -->
+    <div class="hero-photo-col">
+      <div class="hero-photo-frame" data-hover>
+        <img src="assets/photo.jpeg" alt="Swastik Sharma"
+          onerror="this.style.display='none';this.closest('.hero-photo-frame').insertAdjacentHTML('afterbegin','<div class=&quot;photo-placeholder&quot;><svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 20c0-4 3.6-7 8-7s8 3 8 7&quot;/></svg><div class=&quot;photo-placeholder-text&quot;>Place portrait at<br><strong>assets/photo.jpg</strong></div></div>')">
+        <div class="hero-photo-badge">
+          <div class="hero-photo-badge-name">Swastik Sharma</div>
+          <div class="hero-photo-badge-role">CSE &nbsp;·&nbsp; New Delhi &nbsp;·&nbsp; DRDO</div>
+        </div>
+      </div>
+    </div>
 
     <div class="hero-sub-row">
       <p class="hero-descriptor">
@@ -103,7 +125,7 @@
         <a href="https://github.com/Swastik-05" target="_blank" class="btn-outline">GitHub ↗</a>
       </div>
     </div>
-  </div>
+  </div><!-- /hero-content split -->
 
   <!-- Stats bar -->
   <div class="hero-stats-bar">
@@ -323,6 +345,98 @@
     </div>
   </div>
 </section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FILMROLL — Cinematic Photo Strip
+     Add photos at: assets/photo-1.jpg through photo-6.jpg
+     Edit labels/captions below to match your actual photos.
+     ══════════════════════════════════════════════════════════ -->
+<div class="filmroll-section" id="gallery">
+  <div class="filmroll-eyebrow">Behind the frames</div>
+  <div class="filmroll-track-wrap">
+    <div class="filmroll-strip">
+
+      <div class="film-frame">
+        <div class="film-frame-num">001</div>
+        <div class="film-frame-img">
+          <img src="assets/photo-2.jpeg" alt="Portrait"
+            onerror="this.style.display='none';this.parentElement.style.background='#1a1612'">
+        </div>
+        <div class="film-frame-meta">
+          <span class="film-frame-location">Delhi &nbsp;·&nbsp; 2025</span>
+          <span class="film-frame-caption">Portrait</span>
+        </div>
+      </div>
+
+      <div class="film-frame">
+        <div class="film-frame-num">002</div>
+        <div class="film-frame-img">
+          <img src="assets/photo-10.jpeg" alt="Hackathon"
+            onerror="this.style.display='none';this.parentElement.style.background='#12150e'">
+        </div>
+        <div class="film-frame-meta">
+          <span class="film-frame-location">Hackathon &nbsp;·&nbsp; 2024</span>
+          <span class="film-frame-caption">1st Place, GNA University</span>
+        </div>
+      </div>
+
+      <div class="film-frame">
+        <div class="film-frame-num">003</div>
+        <div class="film-frame-img">
+          <img src="assets/photo-4.jpeg" alt="DRDO"
+            onerror="this.style.display='none';this.parentElement.style.background='#0e1014'">
+        </div>
+        <div class="film-frame-meta">
+          <span class="film-frame-location">DRDO HQ &nbsp;·&nbsp; New Delhi</span>
+          <span class="film-frame-caption">ML Research Internship</span>
+        </div>
+      </div>
+
+      <div class="film-frame">
+        <div class="film-frame-num">004</div>
+        <div class="film-frame-img">
+          <img src="assets/photo-5.jpeg" alt="Presenting"
+            onerror="this.style.display='none';this.parentElement.style.background='#130f0a'">
+        </div>
+        <div class="film-frame-meta">
+          <span class="film-frame-location">RACCAI'24 &nbsp;·&nbsp; Conference</span>
+          <span class="film-frame-caption">Best Paper Presenter</span>
+        </div>
+      </div>
+
+      <div class="film-frame">
+        <div class="film-frame-num">005</div>
+        <div class="film-frame-img">
+          <img src="assets/photo-6.jpeg" alt="Tech event"
+            onerror="this.style.display='none';this.parentElement.style.background='#0f1210'">
+        </div>
+        <div class="film-frame-meta">
+          <span class="film-frame-location">Tech Urja'25</span>
+          <span class="film-frame-caption">Best Project Display</span>
+        </div>
+      </div>
+
+      <div class="film-frame">
+        <div class="film-frame-num">006</div>
+        <div class="film-frame-img">
+          <img src="assets/photo-7.jpeg" alt="Candid"
+            onerror="this.style.display='none';this.parentElement.style.background='#0d0d0d'">
+        </div>
+        <div class="film-frame-meta">
+          <span class="film-frame-location">Delhi &nbsp;·&nbsp; 2025</span>
+          <span class="film-frame-caption">Candid</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="filmroll-hint">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    Drag to explore
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </div>
+</div>
+
 
 <!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
 <section class="section section--ruled projects-section" id="projects">

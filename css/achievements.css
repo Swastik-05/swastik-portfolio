@@ -1,0 +1,80 @@
+/* ═══════════════════════════════════════════
+   ACHIEVEMENTS.CSS
+   ═══════════════════════════════════════════ */
+.achievements-section { background: var(--paper); }
+
+.ach-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--col-gap);
+}
+
+.ach-card {
+  border: var(--border-heavy);
+  border-radius: var(--r-lg);
+  padding: var(--sp-8);
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--dur-mid) var(--ease-out), box-shadow var(--dur-mid);
+}
+.ach-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Top colour stripe */
+.ach-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+}
+.ach-card--gold::before  { background: linear-gradient(90deg, #c9940a, #f0c040); }
+.ach-card--blue::before  { background: linear-gradient(90deg, #1a3a7a, #4a7adf); }
+.ach-card--green::before { background: linear-gradient(90deg, #1a7a4a, #3abf7a); }
+.ach-card--red::before   { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+
+/* Big number */
+.ach-card-num {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, var(--text-5xl));
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  line-height: 0.9;
+  margin-bottom: var(--sp-4);
+}
+.ach-card--gold  .ach-card-num { color: #c9940a; }
+.ach-card--blue  .ach-card-num { color: #1a3a7a; }
+.ach-card--green .ach-card-num { color: #1a7a4a; }
+.ach-card--red   .ach-card-num { color: var(--accent); }
+
+.ach-card-title {
+  font-size: var(--text-md);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: var(--sp-3);
+}
+.ach-card-desc {
+  font-size: var(--text-sm);
+  color: var(--ink-light);
+  line-height: 1.7;
+  margin-bottom: var(--sp-5);
+}
+.ach-tag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: var(--r-sm);
+  display: inline-block;
+}
+.ach-card--gold  .ach-tag { background: #fef3c7; color: #92400e; }
+.ach-card--blue  .ach-tag { background: var(--blue-pale); color: var(--blue); }
+.ach-card--green .ach-tag { background: var(--green-pale); color: var(--green); }
+.ach-card--red   .ach-tag { background: var(--accent-pale); color: var(--accent); }
+
+@media (max-width: 768px) {
+  .ach-grid { grid-template-columns: 1fr; }
+}
