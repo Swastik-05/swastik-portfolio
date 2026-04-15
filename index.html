@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swastik Sharma — Software Engineer, Delhi</title>
+  <meta name="description" content="Computer Science Engineer specialising in backend systems, ML pipelines and full-stack development. Based in Delhi, India." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900&family=Geist+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/ticker.css">
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+
+<!-- Page overlay -->
+<div id="pageOverlay" class="page-overlay"></div>
+
+<!-- ══════════════════════════ NAV ══════════════════════════ -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo">
+    Swastik<span class="nav-logo-dot"></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+  </ul>
+  <div class="nav-location">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+      <circle cx="12" cy="9" r="2.5"/>
+    </svg>
+    Delhi, India
+  </div>
+  <a href="mailto:swastiks.1234@gmail.com" class="nav-cta">Hire Me</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="nav-drawer" id="navDrawer">
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#achievements">Achievements</a>
+  <a href="mailto:swastiks.1234@gmail.com">Contact</a>
+</div>
+
+<!-- ══════════════════════════ HERO ══════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="noise-overlay"></div>
+
+  <!-- Meta bar -->
+  <div class="hero-meta">
+    <div class="hero-meta-left">
+      <div class="hero-status">
+        <div class="hero-status-dot"></div>
+        Open to opportunities
+      </div>
+      <div class="hero-meta-divider"></div>
+      <div class="hero-issue"></div>
+    </div>
+    <div class="hero-meta-right">New Delhi ·&nbsp; 28°N 77°E</div>
+  </div>
+
+  <!-- Main content -->
+  <div class="hero-content">
+    <div class="hero-kicker">Computer Science Engineer</div>
+
+    <h1 class="hero-headline">
+      <span class="line"><span class="line-inner">Building systems</span></span>
+      <span class="line"><span class="line-inner">that <em>hold up</em></span></span>
+      <span class="line"><span class="line-inner">under load.</span></span>
+    </h1>
+
+    <div class="hero-sub-row">
+      <p class="hero-descriptor">
+        Backend engineer and ML practitioner from <strong>Delhi</strong>. DRDO intern.
+        6× hackathon winner. I write code that is not just functional — it is
+        <strong>benchmarked, explained, and built to scale</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          See My Work
+        </a>
+        <a href="https://github.com/Swastik-05" target="_blank" class="btn-outline">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats bar -->
+  <div class="hero-stats-bar">
+    <div class="hero-stat">
+      <span class="hero-stat-num" id="stat-hackathons" data-count="6" data-decimals="0">6</span>
+      <span class="hero-stat-label">Hackathons Won</span>
+      <span class="hero-stat-sub">National &amp; University</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num" id="stat-cgpa" data-count="8.03" data-decimals="2">8.03</span>
+      <span class="hero-stat-label">CGPA / 10</span>
+      <span class="hero-stat-sub">Graphic Era University</span>
+    </div>
+    <div class="hero-stat"><span class="hero-stat-num" id="stat-projects" data-count="3" data-decimals="0">3</span>
+      
+      <span class="hero-stat-label">Core Projects</span>
+      <span class="hero-stat-sub">incl. 1 live production</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num" id="stat-speedup" data-count="14" data-decimals="0" data-suffix="×">14×</span>
+      <span class="hero-stat-label">Speedup Achieved</span>
+      <span class="hero-stat-sub">vs sequential baseline</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ TICKER ══════════════════════════ -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-track">
+    <!-- First set -->
+    <span class="ticker-item highlight">DRDO Internship</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Java · Multithreading</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">6× Hackathon Winner</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Token Bucket Algorithm</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Random Forest · Gradient Boosting</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">R² > 0.80</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">React · Firebase · Flask</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">Best Paper — RACCAI'24</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">SHAP Explainability</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">SVM 96.73% Accuracy</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">Delhi, India</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Z-score Anomaly Detection</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">14× Speedup · 50ms Latency</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">TAI-Pro LLM Evaluator</span><span class="ticker-sep">✦</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="ticker-item highlight">DRDO Internship</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Java · Multithreading</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">6× Hackathon Winner</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Token Bucket Algorithm</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Random Forest · Gradient Boosting</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">R² > 0.80</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">React · Firebase · Flask</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">Best Paper — RACCAI'24</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">SHAP Explainability</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">SVM 96.73% Accuracy</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">Delhi, India</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">Z-score Anomaly Detection</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item">14× Speedup · 50ms Latency</span><span class="ticker-sep">✦</span>
+    <span class="ticker-item highlight">TAI-Pro LLM Evaluator</span><span class="ticker-sep">✦</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════ ABOUT ══════════════════════════ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="section-eyebrow reveal from-bottom stagger-1">01 — About</div>
+    <div class="about-grid">
+      <div class="about-text-col">
+        <h2 class="section-title reveal from-bottom stagger-2">Who I <em>am.</em></h2>
+        <div class="about-body reveal from-bottom stagger-3">
+
+        <p class="about-lead">
+            I build <strong>backend systems, ML pipelines, and AI-driven platforms</strong>
+            that are measurable, explainable, and built to scale.
+        </p>
+
+        <div class="about-divider"></div>
+
+        <p>
+            I'm a final-year Computer Science student at <strong>Graphic Era University</strong>,
+            graduating in 2026. My experience includes working at <strong>DRDO Headquarters, New Delhi</strong>
+            on real-world R&D forecasting systems.
+        </p>
+
+        <p>
+            My focus extends into <strong>AI system evaluation, LLM reliability, and interpretable ML</strong>,
+            ensuring models behave correctly under real-world constraints — not just on benchmarks.
+        </p>
+
+        <blockquote class="about-pull-quote">
+            "If it isn't benchmarked, it isn't shipped."
+        </blockquote>
+
+        <p>
+            I’ve led multiple hackathon teams (6 wins, 4 as lead), presented research, and built systems
+            that are tested under load, measured with metrics, and designed for real usage.
+        </p>
+
+        </div>
+        <div class="about-links reveal from-bottom stagger-4">
+          <a href="mailto:swastiks.1234@gmail.com" class="about-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            swastiks.1234@gmail.com
+          </a>
+          <a href="tel:+918851879107" class="about-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12.07a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.41 1.5h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l.76-.76a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16.9z"/></svg>
+            +91 8851879107
+          </a>
+          <a href="https://linkedin.com/in/swastik-sharma2005" target="_blank" class="about-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg>
+            linkedin.com/in/swastik-sharma2005
+          </a>
+          <a href="https://github.com/Swastik-05" target="_blank" class="about-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            github.com/Swastik-05
+          </a>
+        </div>
+      </div>
+
+      <!-- Education card -->
+      <div class="edu-card reveal from-right stagger-3">
+        <div class="edu-card-header">
+          <span>Academic Record</span>
+          <div class="edu-card-header-dot"><span></span><span></span><span></span></div>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">Degree</span>
+          <span class="edu-val">B.Tech CSE</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">University</span>
+          <span class="edu-val">Graphic Era (Deemed) to be university</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">Batch</span>
+          <span class="edu-val">2022 – 2026</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">CGPA</span>
+          <span class="edu-val accent">8.03 / 10</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">Class XII</span>
+          <span class="edu-val">CBSE 2020–22</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">XII Score</span>
+          <span class="edu-val green">86.75%</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">Location</span>
+          <span class="edu-val">Delhi</span>
+        </div>
+        <div class="edu-row">
+          <span class="edu-key">Status</span>
+          <span class="edu-val green">● Open to Work</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ EXPERIENCE ══════════════════════════ -->
+<section class="section section--ruled experience-section" id="experience">
+  <div class="container">
+    <div class="section-eyebrow reveal from-bottom stagger-1">02 — Experience</div>
+    <h2 class="section-title reveal from-bottom stagger-2">Where I've <em>worked.</em></h2>
+
+    <div class="exp-block reveal from-bottom stagger-3">
+      <div class="exp-block-header">
+        <div>
+          <div class="exp-org">DRDO — Defence Research &amp; Development Organisation</div>
+          <div class="exp-role">ML Research Intern · Headquarters, New Delhi</div>
+        </div>
+        <div class="exp-badge">
+          <span class="exp-badge-tag">Research &amp; Defence</span>
+          <span class="exp-period">Jul 2025 – Sep 2025</span>
+        </div>
+      </div>
+      <div class="exp-body">
+        <div class="exp-achievements">
+          <div class="exp-achievement">
+            <div class="exp-achievement-icon">ML PIPELINE</div>
+            <p>Built a forecasting framework for project timelines and cost adherence using <strong>Random Forest</strong> and <strong>Gradient Boosting</strong>, achieving <strong>R² &gt; 0.80</strong> on real-world R&D data.</p>
+          </div>
+          <div class="exp-achievement">
+            <div class="exp-achievement-icon">FEATURE ENGINEERING</div>
+            <p>Analysed cost growth, revision frequency, and delay factors on defence project datasets to support <strong>risk assessment pipelines</strong>.</p>
+          </div>
+          <div class="exp-achievement">
+            <div class="exp-achievement-icon">EXPLAINABILITY · SHAP</div>
+            <p>Applied <strong>SHAP values</strong> to surface key prediction drivers — making model outputs interpretable for non-technical decision-makers.</p>
+          </div>
+          <div class="exp-achievement">
+            <div class="exp-achievement-icon">TAI-PRO FRAMEWORK</div>
+            <p>Designed and built <strong>TAI-Pro</strong>, a modular LLM evaluation system assessing accuracy, robustness, interpretability, and bias with multi-model support.</p>
+            <a href="https://github.com/Swastik-05/tai-pro" target="_blank"
+                    style="color:var(--accent-2);text-decoration:underline;">
+                    View TAI-Pro ↗
+                </a>
+          </div>
+        </div>
+        <div class="exp-tech-row">
+          <div class="exp-tech-label">Tech Stack</div>
+          <div class="chip-row">
+            <span class="chip">Python</span>
+            <span class="chip">Scikit-learn</span>
+            <span class="chip">Random Forest</span>
+            <span class="chip">Gradient Boosting</span>
+            <span class="chip">SHAP</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">LLM Evaluation</span>
+            <span class="chip">Statistical Analysis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
+<section class="section section--ruled projects-section" id="projects">
+  <div class="container">
+    <div class="section-eyebrow reveal from-bottom stagger-1">03 — Projects</div>
+    <h2 class="section-title reveal from-bottom stagger-2">Things I've <em>built.</em></h2>
+
+    <div class="projects-list reveal from-bottom stagger-3">
+
+      <!-- ── Project 1: Rate Limiter ── -->
+      <div class="project-row">
+        <div class="project-num-col">01</div>
+        <div class="project-main-col">
+          <div class="project-header">
+            <h3 class="project-title">Adaptive Multi-threaded Rate Limiter</h3>
+            <span class="project-lang">Java · Backend Systems</span>
+          </div>
+          <p class="project-desc">
+            Production-grade Token Bucket rate limiter with per-user limiting via
+            <code>ConcurrentHashMap</code> and <code>ExecutorService</code>. Simulated 200 requests
+            across 50 threads. Achieved stable ~50ms latency while rejecting up to 97% excess requests.
+          </p>
+          <div class="project-metrics-row">
+            <div class="pm"><span class="pm-val">14×</span><span class="pm-label">Speedup vs sequential</span></div>
+            <div class="pm"><span class="pm-val">97%</span><span class="pm-label">Excess requests rejected</span></div>
+            <div class="pm"><span class="pm-val">~50ms</span><span class="pm-label">Stable latency</span></div>
+            <div class="pm"><span class="pm-val">200</span><span class="pm-label">Concurrent requests</span></div>
+          </div>
+          <div class="chip-row">
+            <span class="chip">Java</span><span class="chip">ConcurrentHashMap</span>
+            <span class="chip">ExecutorService</span><span class="chip">Token Bucket</span>
+            <span class="chip">Multithreading</span>
+          </div>
+        </div>
+        <div class="project-demo-col">
+          <button class="demo-toggle" data-panel="demo-rl" data-hover>Demo</button>
+          <a href="https://github.com/Swastik-05" target="_blank" style="writing-mode:vertical-lr;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);padding:8px 4px;" data-hover>GitHub</a>
+        </div>
+      </div>
+      <div class="project-demo-panel" id="demo-rl">
+        <div class="demo-panel" id="rl-demo">
+          <div class="demo-panel-title">Rate Limiter — Live Simulation</div>
+          <div class="token-bucket-vis"></div>
+          <div class="rl-metrics">
+            <div class="rl-metric">
+              <div class="rl-metric-val accepted" data-rl="accepted">0</div>
+              <div class="rl-metric-label">Accepted</div>
+            </div>
+            <div class="rl-metric">
+              <div class="rl-metric-val rejected" data-rl="rejected">0</div>
+              <div class="rl-metric-label">Rejected</div>
+            </div>
+            <div class="rl-metric">
+              <div class="rl-metric-val tokens" data-rl="tokens">20</div>
+              <div class="rl-metric-label">Tokens Left</div>
+            </div>
+            <div class="rl-metric">
+              <div class="rl-metric-val" data-rl="latency">—</div>
+              <div class="rl-metric-label">Latency</div>
+            </div>
+          </div>
+          <div class="rl-controls">
+            <button class="rl-btn primary" data-rl-btn="single" data-hover>Send Request</button>
+            <button class="rl-btn" data-rl-btn="burst" data-hover>Burst Test (30 req)</button>
+            <button class="rl-btn" data-rl-btn="reset" data-hover>Reset</button>
+          </div>
+          <div class="rl-log"></div>
+        </div>
+      </div>
+
+      <!-- ── Project 2: Anomaly Detector ── -->
+      <div class="project-row">
+        <div class="project-num-col">02</div>
+        <div class="project-main-col">
+          <div class="project-header">
+            <h3 class="project-title">Intelligent Log Monitoring &amp; Anomaly Detection</h3>
+            <span class="project-lang">Python · Flask · Statistics</span>
+          </div>
+          <p class="project-desc">
+            Modular 5-component log analysis pipeline with 4-layer anomaly detection using thresholds,
+            moving averages, z-score, and percentile methods. Flask REST API for real-time integration.
+            Validated on 50+ log samples.
+          </p>
+          <div class="project-metrics-row">
+            <div class="pm"><span class="pm-val">5+</span><span class="pm-label">Pipeline components</span></div>
+            <div class="pm"><span class="pm-val">4-layer</span><span class="pm-label">Detection stack</span></div>
+            <div class="pm"><span class="pm-val">50+</span><span class="pm-label">Samples validated</span></div>
+          </div>
+          <div class="chip-row">
+            <span class="chip">Python</span><span class="chip">Flask</span>
+            <span class="chip">Z-score</span><span class="chip">Moving Averages</span>
+            <span class="chip">Percentile</span><span class="chip">REST API</span>
+          </div>
+        </div>
+        <div class="project-demo-col">
+          <button class="demo-toggle" data-panel="demo-anomaly" data-hover>Demo</button>
+          <a href="https://github.com/Swastik-05" target="_blank" style="writing-mode:vertical-lr;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);padding:8px 4px;" data-hover>GitHub</a>
+        </div>
+      </div>
+      <div class="project-demo-panel" id="demo-anomaly">
+        <div class="demo-panel" id="anomaly-demo">
+          <div class="demo-panel-title">Anomaly Detector — Live Log Stream</div>
+          <div class="rl-metrics" style="margin-bottom:var(--sp-4)">
+            <div class="rl-metric">
+              <div class="rl-metric-val accepted" data-an="normal">0</div>
+              <div class="rl-metric-label">Normal</div>
+            </div>
+            <div class="rl-metric">
+              <div class="rl-metric-val rejected" data-an="anomalies">0</div>
+              <div class="rl-metric-label">Anomalies</div>
+            </div>
+            <div class="rl-metric">
+              <div class="rl-metric-val tokens" data-an="total">0</div>
+              <div class="rl-metric-label">Total Lines</div>
+            </div>
+            <div class="rl-metric">
+              <div class="rl-metric-val" data-an="rate">0%</div>
+              <div class="rl-metric-label">Error Rate</div>
+            </div>
+          </div>
+          <div class="rl-controls" style="margin-bottom:var(--sp-4)">
+            <button class="rl-btn primary" data-an-btn="start" data-hover>Start Stream</button>
+            <button class="rl-btn" data-an-btn="stop" disabled data-hover>Stop</button>
+          </div>
+          <div class="anomaly-stream"></div>
+        </div>
+      </div>
+
+      <!-- ── Project 4: Order Platform ── -->
+      <div class="project-row">
+        <div class="project-num-col">03</div>
+        <div class="project-main-col">
+          <div class="project-header">
+            <h3 class="project-title">Order &amp; Inventory Management Platform</h3>
+            <span class="project-lang live">● Live — React · Firebase</span>
+          </div>
+          <p class="project-desc">
+            Full-stack platform for RS Engineers &amp; Consultants — managing orders, vendor-client
+            tracking, balances, payment status. Concurrent multi-user read/write with Firebase auth.
+            Excel import/export and revenue dashboards.
+          </p>
+          <div class="project-metrics-row">
+            <div class="pm"><span class="pm-val">40%</span><span class="pm-label">Efficiency gain</span></div>
+            <div class="pm"><span class="pm-val">Live</span><span class="pm-label">Production</span></div>
+            <div class="pm"><span class="pm-val">Multi-user</span><span class="pm-label">Concurrent access</span></div>
+          </div>
+          <div class="chip-row">
+            <span class="chip">React</span><span class="chip">Firebase</span>
+            <span class="chip">Firestore</span><span class="chip">Excel I/O</span>
+            <span class="chip">Auth</span><span class="chip">Dashboards</span>
+          </div>
+        </div>
+        <div class="project-demo-col">
+          <a href="https://order-sheet-app-git-ve-12cfb5-swastik-sharmas-projects-0035f187.vercel.app/" target="_blank"
+            style="writing-mode:vertical-lr;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);padding:8px 4px;border:var(--border);border-radius:var(--r-sm);transition:all var(--dur-fast);"
+            data-hover>Live ↗</a>
+        </div>
+      </div>
+
+    </div><!-- /projects-list -->
+  </div>
+</section>
+
+<!-- ══════════════════════════ SKILLS ══════════════════════════ -->
+<section class="section section--paper2 skills-section" id="skills">
+  <div class="container">
+    <div class="section-eyebrow reveal from-bottom stagger-1">04 — Skills</div>
+    <h2 class="section-title reveal from-bottom stagger-2">My <em>toolkit.</em></h2>
+    <div class="skills-outer-grid">
+
+      <div class="skill-group reveal from-bottom stagger-2">
+        <div class="skill-group-header">
+          <span class="skill-group-icon">⟨/⟩</span>
+          <span class="skill-group-name">Languages</span>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-row"><span class="skill-bar-name">Java</span><div class="skill-track"><div class="skill-fill accent" style="--sw:92%"></div></div><span class="skill-pct">92%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">Python</span><div class="skill-track"><div class="skill-fill accent" style="--sw:88%"></div></div><span class="skill-pct">88%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">C++</span><div class="skill-track"><div class="skill-fill" style="--sw:75%"></div></div><span class="skill-pct">75%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">HTML/CSS</span><div class="skill-track"><div class="skill-fill" style="--sw:84%"></div></div><span class="skill-pct">84%</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal from-bottom stagger-3">
+        <div class="skill-group-header">
+          <span class="skill-group-icon">🧠</span>
+          <span class="skill-group-name">AI / Machine Learning</span>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-row"><span class="skill-bar-name">Scikit-learn</span><div class="skill-track"><div class="skill-fill accent" style="--sw:86%"></div></div><span class="skill-pct">86%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">SHAP</span><div class="skill-track"><div class="skill-fill accent" style="--sw:80%"></div></div><span class="skill-pct">80%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">TensorFlow</span><div class="skill-track"><div class="skill-fill" style="--sw:70%"></div></div><span class="skill-pct">70%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">OpenCV</span><div class="skill-track"><div class="skill-fill" style="--sw:65%"></div></div><span class="skill-pct">65%</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal from-bottom stagger-4">
+        <div class="skill-group-header">
+          <span class="skill-group-icon">⚙</span>
+          <span class="skill-group-name">Web / Backend</span>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-row"><span class="skill-bar-name">React</span><div class="skill-track"><div class="skill-fill accent" style="--sw:82%"></div></div><span class="skill-pct">82%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">Flask</span><div class="skill-track"><div class="skill-fill accent" style="--sw:80%"></div></div><span class="skill-pct">80%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">Firebase</span><div class="skill-track"><div class="skill-fill" style="--sw:85%"></div></div><span class="skill-pct">85%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">Node.js</span><div class="skill-track"><div class="skill-fill" style="--sw:68%"></div></div><span class="skill-pct">68%</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal from-bottom stagger-5">
+        <div class="skill-group-header">
+          <span class="skill-group-icon">🔩</span>
+          <span class="skill-group-name">Systems &amp; Tools</span>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-row"><span class="skill-bar-name">Multithreading</span><div class="skill-track"><div class="skill-fill accent" style="--sw:90%"></div></div><span class="skill-pct">90%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">REST APIs</span><div class="skill-track"><div class="skill-fill accent" style="--sw:87%"></div></div><span class="skill-pct">87%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">MySQL</span><div class="skill-track"><div class="skill-fill" style="--sw:74%"></div></div><span class="skill-pct">74%</span></div>
+          <div class="skill-bar-row"><span class="skill-bar-name">Selenium</span><div class="skill-track"><div class="skill-fill" style="--sw:68%"></div></div><span class="skill-pct">68%</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ ACHIEVEMENTS ══════════════════════════ -->
+<section class="section section--ruled achievements-section" id="achievements">
+  <div class="container">
+    <div class="section-eyebrow reveal from-bottom stagger-1">05 — Recognition</div>
+    <h2 class="section-title reveal from-bottom stagger-2">Wins &amp; <em>awards.</em></h2>
+    <div class="ach-grid">
+
+      <div class="ach-card ach-card--gold reveal from-bottom stagger-2">
+        <div class="ach-card-num">6×</div>
+        <div class="ach-card-title">🏆 Hackathon Winner</div>
+        <p class="ach-card-desc">
+          National &amp; University level. Led 4 winning teams. 1st place at GNA, Bennett,
+          Acropolis, GEU, GL Bajaj. <strong>Best Innovator</strong> at GL Bajaj Noida.
+        </p>
+        <span class="ach-tag">National Level</span>
+      </div>
+
+      <div class="ach-card ach-card--blue reveal from-bottom stagger-3">
+        <div class="ach-card-num">96.73%</div>
+        <div class="ach-card-title">📄 Best Paper Presenter</div>
+        <p class="ach-card-desc">
+          RACCAI'24 — SVM model achieving industry-leading 96.73% accuracy, outperforming
+          Random Forest (93.85%), Decision Tree (92.9%), and Logistic Regression (92%).
+        </p>
+        <span class="ach-tag">RACCAI '24</span>
+      </div>
+
+      <div class="ach-card ach-card--green reveal from-bottom stagger-4">
+        <div class="ach-card-num">2×</div>
+        <div class="ach-card-title">🎖 Best Project Display</div>
+        <p class="ach-card-desc">
+          Recognised for outstanding project demonstrations at <strong>Tech Urja'25</strong>
+          and <strong>INNO-TECH'25</strong>.
+        </p>
+        <span class="ach-tag">Tech Urja · INNO-TECH</span>
+      </div>
+
+      <div class="ach-card ach-card--red reveal from-bottom stagger-5">
+        <div class="ach-card-num">118</div>
+        <div class="ach-card-title">🎤 Event Head — DEBSOC GEU</div>
+        <p class="ach-card-desc">
+          Organised and managed a 2-day debate event at Graphic Era University with
+          118 student participants.
+        </p>
+        <span class="ach-tag">Leadership</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ CONTACT ══════════════════════════ -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-eyebrow reveal from-bottom stagger-1">06 — Contact</div>
+    <div class="contact-grid">
+      <div>
+        <h2 class="section-title reveal from-bottom stagger-2">Let's build something <em>real.</em></h2>
+        <p class="contact-body reveal from-bottom stagger-3">
+          I'm open to internships, full-time roles, research collaborations, and interesting
+          problems. Based in <strong style="color:var(--paper)">Delhi, India</strong> — available
+          remotely or on-site.
+        </p>
+        <div class="contact-links reveal from-bottom stagger-4">
+          <a href="mailto:swastiks.1234@gmail.com" class="contact-link" data-hover>
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">Email</span>
+              <span class="cl-val">swastiks.1234@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/swastik-sharma2005" target="_blank" class="contact-link" data-hover>
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">LinkedIn</span>
+              <span class="cl-val">swastik-sharma2005</span>
+            </div>
+          </a>
+          <a href="https://github.com/Swastik-05" target="_blank" class="contact-link" data-hover>
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">GitHub</span>
+              <span class="cl-val">Swastik-05</span>
+            </div>
+          </a>
+          <a href="tel:+918851879107" class="contact-link" data-hover>
+            <div class="cl-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12.07a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.41 1.5h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l.76-.76a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16.9z"/></svg>
+            </div>
+            <div class="cl-text">
+              <span class="cl-label">Phone</span>
+              <span class="cl-val">+91 8851879107</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-cta-box reveal from-right stagger-3">
+        <div class="cta-box-emoji">✦</div>
+        <div class="cta-box-title">Start a Conversation</div>
+        <p class="cta-box-sub">Whether it's a role, a research problem, or just a technical chat — my inbox is open.</p>
+        <a href="mailto:swastiks.1234@gmail.com" class="btn-accent" data-hover>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Say Hello
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-left">Swastik<span>.</span></div>
+    <div class="footer-mid">© 2026 · New Delhi, India · Built with precision</div>
+    <div class="footer-right">
+      <a href="https://github.com/Swastik-05" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/swastik-sharma2005" target="_blank">LinkedIn</a>
+      <a href="mailto:swastiks.1234@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* ═══════════════════════════════════════════
+   TOKENS.CSS — Design System Foundation
+   Theme: Editorial Engineering / Light
+   Fonts: Fraunces (display) + Geist Mono + Plus Jakarta Sans
+   ═══════════════════════════════════════════ */
+
+:root {
+  /* ── Palette ── */
+  --ink:        #0d0d0d;
+  --ink-2:      #1a1a1a;
+  --ink-3:      #2e2e2e;
+  --ink-light:  #5a5a5a;
+  --ink-faint:  #8a8a8a;
+  --paper:      #f5f2ec;
+  --paper-2:    #ede9e1;
+  --paper-3:    #e4e0d8;
+  --paper-4:    #d8d3c9;
+  --white:      #ffffff;
+
+  /* ── Accent: Delhi saffron / Indian engineering precision ── */
+  --accent:     #c8401a;        /* deep saffron-red */
+  --accent-2:   #e85d2f;        /* brighter saffron */
+  --accent-pale:#f5e8e3;        /* pale wash */
+  --green:      #1a7a4a;        /* success / live */
+  --green-pale: #e3f2eb;
+  --blue:       #1a3a7a;        /* link / secondary */
+  --blue-pale:  #e3eaf5;
+
+  /* ── Typography ── */
+  --font-display: 'Fraunces', serif;            /* editorial headlines */
+  --font-mono:    'Geist Mono', monospace;      /* code, labels, data */
+  --font-body:    'Plus Jakarta Sans', sans-serif; /* body, UI */
+
+  /* ── Type Scale ── */
+  --text-xs:    0.688rem;   /* 11px */
+  --text-sm:    0.813rem;   /* 13px */
+  --text-base:  0.938rem;   /* 15px */
+  --text-md:    1.063rem;   /* 17px */
+  --text-lg:    1.25rem;    /* 20px */
+  --text-xl:    1.563rem;   /* 25px */
+  --text-2xl:   2rem;       /* 32px */
+  --text-3xl:   2.75rem;    /* 44px */
+  --text-4xl:   3.75rem;    /* 60px */
+  --text-5xl:   5rem;       /* 80px */
+  --text-6xl:   7rem;       /* 112px */
+
+  /* ── Spacing Scale ── */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-8:  32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+  --sp-32: 128px;
+
+  /* ── Layout ── */
+  --max-w:        1280px;
+  --col-gap:      24px;
+  --section-pad:  clamp(80px, 10vw, 140px);
+  --nav-h:        64px;
+
+  /* ── Borders ── */
+  --border:       1px solid rgba(13,13,13,0.1);
+  --border-med:   1px solid rgba(13,13,13,0.2);
+  --border-heavy: 1px solid rgba(13,13,13,0.4);
+
+  /* ── Radius ── */
+  --r-sm:  4px;
+  --r-md:  8px;
+  --r-lg:  16px;
+  --r-xl:  24px;
+
+  /* ── Shadows ── */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg:  0 12px 40px rgba(0,0,0,0.12);
+  --shadow-xl:  0 24px 64px rgba(0,0,0,0.14);
+
+  /* ── Motion ── */
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:  cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:   200ms;
+  --dur-mid:    400ms;
+  --dur-slow:   700ms;
+  --dur-cinematic: 1100ms;
+}

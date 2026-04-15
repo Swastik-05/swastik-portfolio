@@ -1,0 +1,142 @@
+/* ═══════════════════════════════════════════
+   LAYOUT.CSS — Grid, Containers, Section Rhythm
+   ═══════════════════════════════════════════ */
+
+/* ── Container ── */
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--sp-10);
+}
+@media (max-width: 768px) {
+  .container { padding: 0 var(--sp-6); }
+}
+
+/* ── Section wrapper ── */
+.section {
+  padding: var(--section-pad) 0;
+  position: relative;
+}
+.section--ruled {
+  border-top: var(--border-heavy);
+}
+.section--dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+.section--paper2 {
+  background: var(--paper-2);
+}
+
+/* ── Section meta label ── */
+.section-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: var(--sp-6);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.section-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+}
+
+/* ── Section title ── */
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+  font-weight: 900;
+  line-height: 1.0;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: var(--sp-16);
+}
+.section--dark .section-title { color: var(--paper); }
+.section-title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* ── 2-col editorial grid ── */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--col-gap);
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--col-gap);
+}
+.grid-asymmetric {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .grid-2, .grid-3, .grid-asymmetric {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Horizontal rule ── */
+.rule {
+  border: none;
+  border-top: var(--border-heavy);
+  margin: 0;
+}
+
+/* ── Tag / chip ── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border: var(--border-med);
+  border-radius: var(--r-sm);
+  background: var(--white);
+  color: var(--ink-light);
+  transition: border-color var(--dur-fast), color var(--dur-fast), background var(--dur-fast);
+}
+.chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-pale);
+}
+
+/* ── Chip row ── */
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+/* ── Divider line with text ── */
+.divider-label {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: var(--sp-8);
+}
+.divider-label::before,
+.divider-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--paper-4);
+}
